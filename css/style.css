@@ -24,3 +24,6 @@
 
 /* Distinguish capacity warnings from operational faults. */
 .constraint-label{color:#9a4f05!important;font-weight:650;font-size:11px}.station-card.constraint,.station-card.constraint.selected{border-left:4px solid #d97706}.station-card.fault,.station-card.fault.selected{border-color:#d71945}.capacity-source{font-size:10px;color:#64748b;margin-top:5px}.station-focus .constraint-label{background:none}
+
+/* Equal station cards; operational state distinct from selection. */
+.station-card.compact{background:#fff;border:1px solid #d5dee8;box-shadow:none;min-height:108px}.station-card.compact.cycle-active{border-color:#1565e8;background:#f1f7ff}.station-card.compact.view-selected{outline:1px dashed #7890a8;outline-offset:-3px}.station-card.compact.fault{border-color:#d71945}.station-card.compact.constraint:not(.cycle-active){border-color:#d5dee8}.station-card .scenario-mark{display:block;color:#9a4d13;font-size:10px}.station-card .station-util{height:6px}.station-card .station-util i{transition:width .15s linear}.factory.isometric .scene-wrap{height:clamp(380px,34vw,540px)}.scene-wrap{background:#edf2f6}.clock{min-width:126px}
