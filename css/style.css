@@ -18,3 +18,9 @@
 @media(max-width:660px){.factory.isometric .scene-wrap{height:330px}.monitor .kpi strong{font-size:20px}}
 .factory.isometric .scene-info{top:auto;bottom:8px;width:max-content;height:auto}
 .focus-extra{font-size:11px;color:#52647b;margin-top:5px}.focus-extra summary{cursor:pointer}.focus-oee{margin-top:7px;padding-top:7px}.station-focus{padding:9px}.monitor-guide{margin:6px 0}.station-focus .line{margin-bottom:4px}.station-focus button{margin-top:5px}.station-focus .focus-oee p{margin-top:3px}.monitor .subhead{margin-top:10px;padding-top:8px}
+
+/* Bottleneck-first monitoring */
+.bottleneck-note{margin:8px 0 0;font-size:11px;line-height:1.5}.constraint-label{color:#b91c36!important;font-weight:700;font-size:11px}.station-card.constraint{border-left:4px solid #d71945}.station-card.constraint.selected{border-left:4px solid #d71945}.station-focus .takt-readout{margin-top:6px}.station-focus .takt-readout b{font-size:12px}.station-focus .focus-extra{margin-top:6px}.monitor .kpi .unit{line-height:1.45}
+
+/* Distinguish capacity warnings from operational faults. */
+.constraint-label{color:#9a4f05!important;font-weight:650;font-size:11px}.station-card.constraint,.station-card.constraint.selected{border-left:4px solid #d97706}.station-card.fault,.station-card.fault.selected{border-color:#d71945}.capacity-source{font-size:10px;color:#64748b;margin-top:5px}.station-focus .constraint-label{background:none}
