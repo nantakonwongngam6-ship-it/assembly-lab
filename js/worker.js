@@ -1,0 +1,1 @@
+'use strict';importScripts('engine.js?v=2.2');self.onmessage=e=>{try{const {kind,config,station,reps,depth}=e.data;let r=kind==='run'?AC.simulate(config):AC.alternatives(config,station,reps,depth,(done,total)=>postMessage({type:'progress',done,total}));postMessage({type:'result',result:r});}catch(err){postMessage({type:'error',message:err.message||String(err)});}};
